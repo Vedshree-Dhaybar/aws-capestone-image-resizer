@@ -1,0 +1,1 @@
+# aws-capestone-image-resizer
